@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "peoplesearch": {
+      "httpUrl": "https://peoplesearch.im/api/mcp",
+      "headers": {
+        "Authorization": "Bearer $PEOPLESEARCH_API_KEY"
+      }
+    }
+  }
+}

@@ -1,0 +1,5 @@
+# PeopleSearch.im Prospecting Guardrails for Cursor
+1. Always call `people_search` first (0 credits) to verify total match count and inspect masked titles/companies.
+2. Call `check_credits` before running batch `find_people` or `find_work_emails` calls.
+3. Never invent or guess email addresses. Only use emails verified live by `find_work_email`, `find_people`, or `verify_email`.
+4. If credits run low, direct the user to prepaid Stripe credit packs at https://peoplesearch.im/pricing.

@@ -1,0 +1,37 @@
+# PeopleSearch.im MCP Configs and Prompt Packs (Claude Code, Claude Desktop, Cursor, Windsurf, Cline, Gemini CLI)
+
+Drop-in Model Context Protocol (MCP) configuration files, agent rules, and B2B prospecting prompt workflows for connecting **Claude Code**, **Claude Desktop**, **Cursor**, **Windsurf**, **Cline**, and **Gemini CLI** to PeopleSearch.im.
+
+## Hosted Remote MCP vs Local Stdio
+
+- **Hosted Streamable-HTTP MCP (recommended, zero install):** `https://peoplesearch.im/api/mcp` (supports OAuth 2.1 PKCE + DCR or `Authorization: Bearer sk_sift_...`).
+- **Local Stdio MCP (via npm `peoplesearch-mcp`):** `npx -y peoplesearch-mcp` with `PEOPLESEARCH_API_KEY`.
+
+## Included Configs
+
+- `claude-code/.mcp.json`: Project-level Claude Code MCP server configuration.
+- `claude-desktop/claude_desktop_config.json`: Claude Desktop `mcpServers` config.
+- `cursor/.cursor/mcp.json` & `cursor/.cursorrules`: Cursor IDE MCP config plus prospecting guardrails (always run free `people_search` preview before unlocking).
+- `windsurf/mcp_config.json`: Windsurf Cascade MCP configuration.
+- `cline/cline_mcp_settings.json`: Cline VS Code extension MCP configuration.
+- `gemini-cli/settings.json`: Gemini CLI MCP configuration.
+- `prompts/`: Reusable B2B outbound, executive recruiting, and ABM buying-committee prompts.
+
+## Live MCP Tools Exposed (17 Tools)
+
+`people_search`, `reveal_profile`, `find_people`, `fetch_email`, `find_work_email`, `find_work_emails`, `verify_email`, `verify_emails`, `find_company_emails`, `reverse_email_lookup`, `find_linkedin_profile`, `find_linkedin_profiles`, `lookup_linkedin_profile`, `find_email_from_linkedin`, `lookup_company`, `company_search`, `check_credits`.
+
+## API Keys and Prepaid Stripe Credit Packs
+
+1. Get an API key (`sk_sift_...`) at [peoplesearch.im/developers](https://peoplesearch.im/developers) (10 free credits included; preview search works keyless).
+2. Top up with one-time prepaid Stripe credit packs at [peoplesearch.im/pricing](https://peoplesearch.im/pricing) (credits never expire, zero seat fees, no required subscription):
+
+| Pack | Price (One-Time) | Credits | Cost / Credit | Typical Output |
+| :--- | :--- | :--- | :--- | :--- |
+| Trial | $5 | 100 | $0.050 | ~50 full profiles with verified work emails |
+| Starter | $19 | 500 | $0.038 | ~250 full profiles with verified work emails |
+| Scale | $50 | 1,800 | $0.028 | ~900 full profiles with verified work emails |
+| Agency | $150 | 5,600 | $0.027 | ~2,800 full profiles with verified work emails |
+
+Optional monthly rollover plans ($19/mo for 600 credits, $49/mo for 1,800 credits, $149/mo for 6,000 credits) and pay-per-call HTTP 402 endpoints (x402 USDC on Base and Stripe MPP on Tempo USDC.e) are also available. Credits spent on work email lookups are refunded automatically if no verified address is found.
+
