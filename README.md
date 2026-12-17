@@ -35,3 +35,11 @@ Drop-in Model Context Protocol (MCP) configuration files, agent rules, and B2B p
 
 Optional monthly rollover plans ($19/mo for 600 credits, $49/mo for 1,800 credits, $149/mo for 6,000 credits) and pay-per-call HTTP 402 endpoints (x402 USDC on Base and Stripe MPP on Tempo USDC.e) are also available. Credits spent on work email lookups are refunded automatically if no verified address is found.
 
+
+
+## Ready-to-Run Agent & CI Templates (`templates/`)
+
+- `templates/crewai-peoplesearch-agent.py`: CrewAI B2B outbound researcher combining plain-English people search and 24/7 live company domain intel.
+- `templates/openai-agents-peoplesearch.py`: OpenAI Agents SDK connected directly to `https://peoplesearch.im/api/mcp` over Streamable HTTP.
+- `templates/x402-mpp-agent-quickstart.mjs`: Zero-signup HTTP 402 pay-per-call quickstart for x402 (Base USDC) & Stripe MPP (Tempo USDC.e). Full guide: https://peoplesearch.im/developers/x402
+- `templates/github-action-lead-enrichment.yml`: Scheduled weekly B2B lead enrichment workflow using `founden-bot/peoplesearch-action@v1`. Full guide: https://peoplesearch.im/developers/cli
