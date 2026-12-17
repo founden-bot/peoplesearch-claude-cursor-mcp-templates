@@ -1,0 +1,44 @@
+# .github/workflows/enrich-leads.yml
+# Enrich a CSV or generate weekly verified B2B lead lists in GitHub Actions
+# Powered by founden-bot/peoplesearch-action@v1 (pay-as-you-go credits from $5)
+# Add PEOPLESEARCH_API_KEY in Repo Settings > Secrets and variables > Actions
+
+name: Weekly B2B Lead Enrichment
+
+on:
+  workflow_dispatch:
+    inputs:
+      query:
+        description: "Plain-English people search query"
+        required: true
+        default: "Heads of Revenue Operations at B2B SaaS companies in New York"
+      count:
+        description: "Number of verified contacts to unlock"
+        required: true
+        default: "10"
+  schedule:
+    - cron: "0 13 * * 1" # Every Monday at 13:00 UTC
+
+jobs:
+  enrich:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Find verified B2B contacts with PeopleSearch.im
+        id: leads
+        uses: founden-bot/peoplesearch-action@v1
+        with:
+          api_key: ${{ secrets.PEOPLESEARCH_API_KEY }}
+          mode: deliver
+          query: ${{ github.event.inputs.query || 'Heads of Revenue Operations at B2B SaaS companies in New York' }}
+          count: ${{ github.event.inputs.count || '10' }}
+          with_email: "true"
+          output_file: leads-enriched.csv
+
+      - name: Upload enriched CSV artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: enriched-leads
+          path: leads-enriched.csv
