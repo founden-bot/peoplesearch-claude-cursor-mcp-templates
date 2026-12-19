@@ -4,12 +4,13 @@ Drop-in Model Context Protocol (MCP) configuration files, agent rules, and B2B p
 
 ## Quick Install by Assistant
 
-- **Claude (Web, Desktop, Code):** Install the official [PeopleSearch.im Claude Plugin](https://peoplesearch.im/mcp?utm_source=github&utm_medium=readme&utm_campaign=templates) or add remote MCP `https://peoplesearch.im/api/mcp` with OAuth 2.1.
-- **Perplexity (Custom MCP Connector):** Copy `perplexity/connector.json` (`https://peoplesearch.im/api/mcp`, Streamable HTTP + OAuth 2.1). Full guide: [peoplesearch.im/developers/cookbooks/perplexity-mcp](https://peoplesearch.im/developers/cookbooks/perplexity-mcp).
+- **Claude (Web, Desktop, Code):** Install the official [PeopleSearch.im Claude Plugin](https://peoplesearch.im/mcp/claude?utm_source=github&utm_medium=readme&utm_campaign=templates) or add remote MCP `https://peoplesearch.im/api/mcp` with OAuth 2.1.
+- **Perplexity (Custom MCP Connector):** Copy `perplexity/connector.json` (`https://peoplesearch.im/api/mcp`, Streamable HTTP + OAuth 2.1). Full guides: [peoplesearch.im/mcp/perplexity](https://peoplesearch.im/mcp/perplexity?utm_source=github&utm_medium=readme&utm_campaign=templates) and [Perplexity MCP cookbook](https://peoplesearch.im/developers/cookbooks/perplexity-mcp).
 - **Gemini CLI Extension:** `gemini extensions install https://github.com/founden-bot/peoplesearch-mcp` (listed in the official Gemini CLI Extensions Gallery). Guide: [peoplesearch.im/developers/cookbooks/gemini-cli-mcp](https://peoplesearch.im/developers/cookbooks/gemini-cli-mcp).
 - **Codex CLI & VS Code:** Copy `codex/config.toml` or `vscode/mcp.json`. Guide: [peoplesearch.im/developers/cookbooks/codex-vscode-mcp](https://peoplesearch.im/developers/cookbooks/codex-vscode-mcp).
 - **Agent Skills (`skills.sh`):** `npx -y skills add founden-bot/peoplesearch-mcp` (works across Claude Code, Cursor, Gemini CLI, Codex, and Windsurf).
 - **Context7 Live Docs:** Use `/founden-bot/peoplesearch-mcp` or `/founden-bot/peoplesearch-claude-cursor-mcp-templates` in Context7.
+- **Q1 2027 Multi-Assistant Prospecting Guide:** [Claude, Perplexity & Gemini CLI verified work emails without seat fees](https://peoplesearch.im/blog/q1-2027-b2b-prospecting-claude-perplexity-gemini-mcp) (Monthly Rollover Plans from $19/mo with 20% off Month 1 auto-applied, or non-expiring packs from $5).
 - **Pricing:** Free masked search preview with no account, 10 free credits on signup, and one-time pay-as-you-go packs starting at **$5 for 100 credits** ($0.05/credit, never expire, no subscription). Unfound emails are refunded automatically.
 
 ## Hosted Remote MCP vs Local Stdio
