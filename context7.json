@@ -1,0 +1,9 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "PeopleSearch.im MCP Templates (Claude, Perplexity, Gemini CLI, Cursor, Codex)",
+  "description": "Drop-in MCP client configurations, agent rules, and B2B prospecting prompt packs for Claude, Perplexity, Gemini CLI, Cursor, Windsurf, VS Code, Cline, and Codex CLI.",
+  "folders": [
+    "prompts",
+    "templates"
+  ]
+}
