@@ -1,0 +1,10 @@
+{
+  "name": "PeopleSearch.im",
+  "transport": "streamable-http",
+  "url": "https://peoplesearch.im/api/mcp",
+  "authentication": {
+    "type": "oauth2",
+    "fallbackHeader": "Authorization: Bearer sk_sift_YOUR_API_KEY"
+  },
+  "docs": "https://peoplesearch.im/developers/cookbooks/perplexity-mcp"
+}
