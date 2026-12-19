@@ -1,0 +1,5 @@
+# OpenAI Codex CLI (~/.codex/config.toml)
+# Or run: codex mcp add peoplesearch --url https://peoplesearch.im/api/mcp
+
+[mcp_servers.peoplesearch]
+url = "https://peoplesearch.im/api/mcp"
