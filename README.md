@@ -1,6 +1,16 @@
-# PeopleSearch.im MCP Configs and Prompt Packs (Claude Code, Claude Desktop, Cursor, Windsurf, Cline, Gemini CLI)
+# PeopleSearch.im MCP Configs and Prompt Packs (Claude, Perplexity, Gemini CLI, Codex, VS Code, Cursor, Windsurf, Cline)
 
 Drop-in Model Context Protocol (MCP) configuration files, agent rules, and B2B prospecting prompt workflows for connecting **Claude Code**, **Claude Desktop**, **Cursor**, **Windsurf**, **Cline**, and **Gemini CLI** to PeopleSearch.im.
+
+## Quick Install by Assistant
+
+- **Claude (Web, Desktop, Code):** Install the official [PeopleSearch.im Claude Plugin](https://peoplesearch.im/mcp?utm_source=github&utm_medium=readme&utm_campaign=templates) or add remote MCP `https://peoplesearch.im/api/mcp` with OAuth 2.1.
+- **Perplexity (Custom MCP Connector):** Copy `perplexity/connector.json` (`https://peoplesearch.im/api/mcp`, Streamable HTTP + OAuth 2.1). Full guide: [peoplesearch.im/developers/cookbooks/perplexity-mcp](https://peoplesearch.im/developers/cookbooks/perplexity-mcp).
+- **Gemini CLI Extension:** `gemini extensions install https://github.com/founden-bot/peoplesearch-mcp` (listed in the official Gemini CLI Extensions Gallery). Guide: [peoplesearch.im/developers/cookbooks/gemini-cli-mcp](https://peoplesearch.im/developers/cookbooks/gemini-cli-mcp).
+- **Codex CLI & VS Code:** Copy `codex/config.toml` or `vscode/mcp.json`. Guide: [peoplesearch.im/developers/cookbooks/codex-vscode-mcp](https://peoplesearch.im/developers/cookbooks/codex-vscode-mcp).
+- **Agent Skills (`skills.sh`):** `npx -y skills add founden-bot/peoplesearch-mcp` (works across Claude Code, Cursor, Gemini CLI, Codex, and Windsurf).
+- **Context7 Live Docs:** Use `/founden-bot/peoplesearch-mcp` or `/founden-bot/peoplesearch-claude-cursor-mcp-templates` in Context7.
+- **Pricing:** Free masked search preview with no account, 10 free credits on signup, and one-time pay-as-you-go packs starting at **$5 for 100 credits** ($0.05/credit, never expire, no subscription). Unfound emails are refunded automatically.
 
 ## Hosted Remote MCP vs Local Stdio
 
