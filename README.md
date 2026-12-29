@@ -10,8 +10,8 @@ Drop-in Model Context Protocol (MCP) configuration files, agent rules, and B2B p
 - **Codex CLI & VS Code:** Copy `codex/config.toml` or `vscode/mcp.json`. Guide: [peoplesearch.im/developers/cookbooks/codex-vscode-mcp](https://peoplesearch.im/developers/cookbooks/codex-vscode-mcp).
 - **Agent Skills (`skills.sh`):** `npx -y skills add founden-bot/peoplesearch-mcp` (works across Claude Code, Cursor, Gemini CLI, Codex, and Windsurf).
 - **Context7 Live Docs:** Use `/founden-bot/peoplesearch-mcp` or `/founden-bot/peoplesearch-claude-cursor-mcp-templates` in Context7.
-- **Q1 2027 Multi-Assistant Prospecting Guide:** [Claude, Perplexity & Gemini CLI verified work emails without seat fees](https://peoplesearch.im/blog/q1-2027-b2b-prospecting-claude-perplexity-gemini-mcp) (Monthly Rollover Plans from $19/mo with 20% off Month 1 auto-applied, or non-expiring packs from $5).
-- **Pricing:** Free masked search preview with no account, 10 free credits on signup, and one-time pay-as-you-go packs starting at **$5 for 100 credits** ($0.05/credit, never expire, no subscription). Unfound emails are refunded automatically.
+- **Q1 2027 Multi-Assistant Prospecting Guide:** [Claude, Perplexity & Gemini CLI verified work emails without seat fees](https://peoplesearch.im/blog/q1-2027-b2b-prospecting-claude-perplexity-gemini-mcp) (Monthly Rollover Plans from $19/mo with 20% off Month 1 auto-applied, or one-time packs from $5, valid for 12 months).
+- **Pricing:** Free masked search preview with no account, 10 free credits on signup, and one-time pay-as-you-go packs starting at **$5 for 100 credits** ($0.05/credit, valid for 12 months, no subscription). Unfound emails are refunded automatically.
 
 ## Hosted Remote MCP vs Local Stdio
 
@@ -35,7 +35,7 @@ Drop-in Model Context Protocol (MCP) configuration files, agent rules, and B2B p
 ## API Keys and Prepaid Stripe Credit Packs
 
 1. Get an API key (`sk_sift_...`) at [peoplesearch.im/developers](https://peoplesearch.im/developers) (10 free credits included; preview search works keyless).
-2. Top up with one-time prepaid Stripe credit packs at [peoplesearch.im/pricing](https://peoplesearch.im/pricing) (credits never expire, zero seat fees, no required subscription):
+2. Top up with one-time prepaid Stripe credit packs at [peoplesearch.im/pricing](https://peoplesearch.im/pricing) (credits are valid for 12 months from purchase, zero seat fees, no required subscription):
 
 | Pack | Price (One-Time) | Credits | Cost / Credit | Typical Output |
 | :--- | :--- | :--- | :--- | :--- |
