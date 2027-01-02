@@ -1,9 +1,22 @@
 {
   "$schema": "https://context7.com/schema/context7.json",
   "projectTitle": "PeopleSearch.im MCP Templates (Claude, Perplexity, Gemini CLI, Cursor, Codex)",
-  "description": "Drop-in MCP client configurations, agent rules, and B2B prospecting prompt packs for Claude, Perplexity, Gemini CLI, Cursor, Windsurf, VS Code, Cline, and Codex CLI.",
+  "description": "Drop-in OAuth 2.1 and API-key MCP configurations, GEMINI.md, CLAUDE.md, and Q1 2027 B2B recruiting and sales-ops prompt playbooks for Claude, Perplexity, Gemini CLI, Cursor, Windsurf, Cline, VS Code, and Codex.",
   "folders": [
+    "claude-code",
+    "claude-desktop",
+    "perplexity",
+    "gemini-cli",
+    "cursor",
     "prompts",
     "templates"
+  ],
+  "excludeFiles": [
+    "LICENSE"
+  ],
+  "rules": [
+    "Use remote Streamable HTTP MCP at https://peoplesearch.im/api/mcp with OAuth 2.1 for Claude, Perplexity, and Gemini CLI, or Bearer sk_sift_... API key.",
+    "Preview searches are free; unfound work emails refund automatically; one-time credit packs ($5 to $499, valid 12 months, $0 seat fees) include +50% Welcome bonus for 7 days after signup.",
+    "Monthly Rollover plans ($19/$49/$149/mo, 12-month rollover) apply 20% off Month 1 automatically at checkout through January 15, 2027."
   ]
 }
