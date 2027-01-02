@@ -63,3 +63,10 @@ Optional monthly rollover plans ($19/mo for 600 credits, $49/mo for 1,800 credit
 - **Threshold Auto-Top-Up:** Opt in on any $19 to $499 pack so your balance refills automatically at 50 credits (configurable threshold 5 to 10,000 cr and monthly cap up to $20,000/mo, off anytime).
 - **Verified-only CSV deliverability & zero duplicate spend:** Separate mail-server-confirmed (`Verified`) addresses from uncertain rows, refund unfound emails automatically, skip previously unlocked people (`newOnly` / `new_only`), and download instant Stripe PDF team invoices.
 - **Built for recruiters, outbound sales teams, researchers, and AI-agent developers:** Estimate shared team credit pools at <https://peoplesearch.im/teams?utm_source=github&utm_medium=readme>, or read the [2027 pay-as-you-go contact lookup guide](https://peoplesearch.im/blog/pay-as-you-go-b2b-contact-lookup-without-annual-contracts-2027?utm_source=github&utm_medium=readme).
+
+## 2027 Assistant Playbooks & Open Benchmark
+- **Claude Code & Claude Desktop rules:** [`claude-code/CLAUDE.md`](./claude-code/CLAUDE.md)
+- **Perplexity Custom MCP recruiting & RevOps playbooks:** [`perplexity/sales-ops-recruiting-playbooks.md`](./perplexity/sales-ops-recruiting-playbooks.md)
+- **Gemini CLI instructions & extension setup:** [`gemini-cli/GEMINI.md`](./gemini-cli/GEMINI.md)
+- **Runnable multi-assistant workflows:** [founden-bot/peoplesearch-workflows/perplexity-claude-gemini-mcp](https://github.com/founden-bot/peoplesearch-workflows/tree/main/perplexity-claude-gemini-mcp)
+- **Q1 2027 MCP & Pay-As-You-Go Pricing Benchmark (JSON + CSV):** [Zenodo DOI 10.5281/zenodo.25887307](https://zenodo.org/records/25887307)
