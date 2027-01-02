@@ -15,4 +15,4 @@ Or configure `~/.gemini/settings.json` with `"httpUrl": "https://peoplesearch.im
 4. **Never pay for empty emails:** Live SMTP verification refunds the email credit automatically when no deliverable address is confirmed.
 5. **Respect budgets:** Every search preview is free. Credit packs start at $5 (100 cr; 150 cr with 7-day +50% Welcome bonus) up to $499 Volume Team (19,000 cr, $0 seat fees, optional Auto-Top-Up), valid 12 months from purchase. Monthly Rollover plans ($19/$49/$149/mo) are 20% off Month 1 automatically through January 15, 2027.
 
-Docs & keys: https://peoplesearch.im/mcp/gemini | https://peoplesearch.im/pricing
+Docs & keys: https://peoplesearch.im/mcp | https://peoplesearch.im/pricing
