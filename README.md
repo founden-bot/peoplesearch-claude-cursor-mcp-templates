@@ -93,3 +93,8 @@ Native non-ChatGPT installs included in this repo and in [`founden-bot/peoplesea
 - **Windmill Bun/TS Workflows:** `npm install windmill-peoplesearch@1.0.0`
 - **Proxycurl Drop-in Replacement:** `npm install peoplesearch-proxycurl-shim@1.2.0`
 - **Q1 2027 Live Accuracy Benchmark (DOI):** https://doi.org/10.5281/zenodo.25889070
+
+## Go SDK, Homebrew CLI & Zero-Approval Spreadsheet Kits
+- **Go SDK & CLI (`pkg.go.dev`)**: `go get github.com/founden-bot/peoplesearch-go@v1.0.0` · `brew install founden-bot/tap/peoplesearch` ([founden-bot/peoplesearch-go](https://github.com/founden-bot/peoplesearch-go))
+- **Google Sheets (Copy-Paste Apps Script)** & **Microsoft Excel (Power Query M / Office Scripts)**: 7 live formulas + 1-click 25-company bulk enrichment ([founden-bot/peoplesearch-workflows](https://github.com/founden-bot/peoplesearch-workflows/tree/main/google-sheets-apps-script))
+- **Agent Skills (`skills.sh`)**: `npx -y skills add founden-bot/peoplesearch-claude-gemini-perplexity-kit` (`peoplesearch-recruiting`, `clay-peoplesearch`, `peoplesearch-google-sheets`, `peoplesearch-go`)
