@@ -1,0 +1,14 @@
+{
+  "name": "peoplesearch-im",
+  "version": "1.0.0",
+  "description": "Plain-English B2B people search, 25-domain company batch enrichment, hiring manager lookup, and live-verified work emails for Gemini CLI via PeopleSearch.im Remote MCP.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "peoplesearch": {
+      "httpUrl": "https://peoplesearch.im/api/mcp",
+      "headers": {
+        "Authorization": "Bearer ${PEOPLESEARCH_API_KEY}"
+      }
+    }
+  }
+}
